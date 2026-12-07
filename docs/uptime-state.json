@@ -1,13 +1,13 @@
 {
   "targets": {
     "api": {
-      "consecutiveFailures": 224,
+      "consecutiveFailures": 225,
       "lastStatus": "down",
-      "lastCheckedAt": "2026-12-07T09:57:18.324Z",
+      "lastCheckedAt": "2026-12-07T23:44:33.791Z",
       "today": {
         "date": "2026-12-07",
         "up": 0,
-        "down": 2
+        "down": 3
       },
       "history": [
         {
@@ -466,10 +466,10 @@
     "web": {
       "consecutiveFailures": 0,
       "lastStatus": "up",
-      "lastCheckedAt": "2026-12-07T09:57:18.638Z",
+      "lastCheckedAt": "2026-12-07T23:44:34.047Z",
       "today": {
         "date": "2026-12-07",
-        "up": 2,
+        "up": 3,
         "down": 0
       },
       "history": [
@@ -927,13 +927,13 @@
       "lastError": null
     },
     "synthetic": {
-      "consecutiveFailures": 1171,
+      "consecutiveFailures": 1172,
       "lastStatus": "down",
-      "lastCheckedAt": "2026-12-07T09:57:18.734Z",
+      "lastCheckedAt": "2026-12-07T23:44:34.144Z",
       "today": {
         "date": "2026-12-07",
         "up": 0,
-        "down": 2
+        "down": 3
       },
       "history": [
         {
