@@ -1,13 +1,13 @@
 {
   "targets": {
     "api": {
-      "consecutiveFailures": 282,
+      "consecutiveFailures": 283,
       "lastStatus": "down",
-      "lastCheckedAt": "2026-12-26T01:50:01.941Z",
+      "lastCheckedAt": "2026-12-26T07:59:45.365Z",
       "today": {
         "date": "2026-12-26",
         "up": 0,
-        "down": 1
+        "down": 2
       },
       "history": [
         {
@@ -466,10 +466,10 @@
     "web": {
       "consecutiveFailures": 0,
       "lastStatus": "up",
-      "lastCheckedAt": "2026-12-26T01:50:02.174Z",
+      "lastCheckedAt": "2026-12-26T07:59:45.627Z",
       "today": {
         "date": "2026-12-26",
-        "up": 1,
+        "up": 2,
         "down": 0
       },
       "history": [
@@ -927,13 +927,13 @@
       "lastError": null
     },
     "synthetic": {
-      "consecutiveFailures": 1229,
+      "consecutiveFailures": 1230,
       "lastStatus": "down",
-      "lastCheckedAt": "2026-12-26T01:50:16.351Z",
+      "lastCheckedAt": "2026-12-26T08:00:00.628Z",
       "today": {
         "date": "2026-12-26",
         "up": 0,
-        "down": 1
+        "down": 2
       },
       "history": [
         {
@@ -1387,7 +1387,7 @@
           "down": 4
         }
       ],
-      "lastError": "POST https://quay-api.onrender.com/links -> HTTP 401 (expected 201)"
+      "lastError": "This operation was aborted"
     }
   }
 }
