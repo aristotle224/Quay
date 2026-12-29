@@ -1,12 +1,12 @@
 {
   "targets": {
     "api": {
-      "consecutiveFailures": 1,
-      "lastStatus": "down",
-      "lastCheckedAt": "2026-12-29T16:44:21.761Z",
+      "consecutiveFailures": 0,
+      "lastStatus": "up",
+      "lastCheckedAt": "2026-12-29T22:28:21.456Z",
       "today": {
         "date": "2026-12-29",
-        "up": 2,
+        "up": 3,
         "down": 1
       },
       "history": [
@@ -461,15 +461,15 @@
           "down": 2
         }
       ],
-      "lastError": "https://quay-api.onrender.com/health -> HTTP 429"
+      "lastError": null
     },
     "web": {
       "consecutiveFailures": 0,
       "lastStatus": "up",
-      "lastCheckedAt": "2026-12-29T16:44:22.130Z",
+      "lastCheckedAt": "2026-12-29T22:28:21.713Z",
       "today": {
         "date": "2026-12-29",
-        "up": 3,
+        "up": 4,
         "down": 0
       },
       "history": [
@@ -927,13 +927,13 @@
       "lastError": null
     },
     "synthetic": {
-      "consecutiveFailures": 1243,
+      "consecutiveFailures": 1244,
       "lastStatus": "down",
-      "lastCheckedAt": "2026-12-29T16:44:22.152Z",
+      "lastCheckedAt": "2026-12-29T22:28:21.826Z",
       "today": {
         "date": "2026-12-29",
         "up": 0,
-        "down": 3
+        "down": 4
       },
       "history": [
         {
@@ -1387,7 +1387,7 @@
           "down": 3
         }
       ],
-      "lastError": "POST https://quay-api.onrender.com/links -> HTTP 429 (expected 201)"
+      "lastError": "POST https://quay-api.onrender.com/links -> HTTP 401 (expected 201)"
     }
   }
 }
